@@ -1,4 +1,5 @@
 This document includes the step-by-step process for converting to NixOS
+## Setup
 1. Obtain the latest GNOME (64 bit, Intel/AMD) ISO from the website
 2. Flash this ISO to a 16GB USB Thumb drive using Balerena Etcher (Found on all existing installs of NixOS on algorave devices)
 3. Plug USB drive into computer to convert, and turn it on,
